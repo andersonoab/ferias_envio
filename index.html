@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Envio de Férias ADP | Sonova RH</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rufina:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--pri:#0083CA;--pri-h:#006BA7;--dark:#003C64;--teal:#005A64;--light:#6EB4DC;--wine:#7D0041;--rust:#8C321E;--txt:#333333;--muted:#646464;--bd:#CCCCCC;--bg:#FFFFFF;--th:#E8F3FA;--green:#1E8E5A;--green-h:#177548;--grey:#8A8F94;--red:#B3261E;--sel:#FFF4C2;--zebra:#FAFBFC}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--txt);font-family:'Roboto',Segoe UI,Arial,sans-serif;font-weight:300;font-size:13px}
+h1,h2,h3{font-family:'Rufina',Georgia,serif;font-weight:700;margin:0}
+header.top{background:var(--pri);color:#fff;padding:12px 22px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+header.top h1{font-size:21px}
+header.top .sub{font-size:11px;opacity:.95}
+header.top .libs{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap}
+.chip{font-size:10.5px;padding:3px 8px;border-radius:10px;background:rgba(255,255,255,.18);color:#fff;white-space:nowrap}
+.chip.ok::before{content:'● ';color:#9BE3B9}.chip.no::before{content:'● ';color:#FFB4B4}.chip.wait::before{content:'● ';color:#FFE08A}
+nav.tabs{display:flex;gap:4px;padding:8px 18px 0;border-bottom:1px solid var(--bd);background:#fff;position:sticky;top:0;z-index:20;flex-wrap:wrap}
+nav.tabs button{border:1px solid var(--bd);border-bottom:none;background:#F4F6F8;color:var(--dark);padding:8px 16px;border-radius:6px 6px 0 0;cursor:pointer;font:500 12.5px 'Roboto',sans-serif}
+nav.tabs button.on{background:var(--pri);color:#fff;border-color:var(--pri)}
+nav.tabs .spacer{flex:1}
+main{padding:16px 18px 60px}
+.tab{display:none}.tab.on{display:block}
+.card{border:1px solid var(--bd);border-radius:8px;padding:14px 16px;background:#fff;margin-bottom:14px}
+.card h2{font-size:16px;color:var(--dark);margin-bottom:8px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:1000px){.grid2{grid-template-columns:1fr}}
+.muted{color:var(--muted)}.small{font-size:11.5px}
+.btn{border:none;border-radius:6px;padding:8px 14px;cursor:pointer;color:#fff;font:500 12.5px 'Roboto',sans-serif;background:var(--pri);white-space:nowrap}
+.btn:hover{background:var(--pri-h)}.btn.green{background:var(--green)}.btn.green:hover{background:var(--green-h)}
+.btn.sec{background:var(--light)}.btn.sec:hover{background:#4FA1D1}.btn.grey{background:var(--grey)}.btn.grey:hover{background:#70757A}
+.btn.red{background:var(--red)}.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.sm{padding:5px 10px;font-size:11.5px}.btn.lg{padding:11px 20px;font-size:14px}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.drop{border:2px dashed var(--bd);border-radius:8px;padding:18px;text-align:center;color:var(--muted);cursor:pointer;transition:.15s}
+.drop.over,.drop:hover{border-color:var(--pri);color:var(--pri);background:#F7FBFE}
+input[type=text],input[type=email],select,textarea{font:300 12.5px 'Roboto',sans-serif;color:var(--txt);border:1px solid var(--bd);border-radius:6px;padding:7px 9px;background:#fff;width:100%}
+textarea{min-height:230px;resize:vertical;line-height:1.45}
+label.f{display:block;font-size:11px;color:var(--muted);margin:8px 0 3px;font-weight:500;text-transform:uppercase;letter-spacing:.3px}
+.map{display:grid;grid-template-columns:repeat(3,1fr);gap:4px 12px}
+@media(max-width:800px){.map{grid-template-columns:1fr}}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:10px;margin-bottom:12px}
+.kpi{border:1px solid var(--bd);border-radius:8px;padding:10px 12px;cursor:pointer;background:#fff}
+.kpi:hover{border-color:var(--pri)}.kpi.on{outline:2px solid var(--pri)}
+.kpi .v{font:700 22px 'Rufina',serif;color:var(--dark)}.kpi .l{font-size:10.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.3px}
+.kpi.k-ok .v{color:var(--green)}.kpi.k-al .v{color:var(--rust)}.kpi.k-pe .v{color:var(--wine)}.kpi.k-er .v{color:var(--red)}
+.tblwrap{border:1px solid var(--bd);border-radius:8px;overflow:auto;max-height:62vh}
+table.t{border-collapse:collapse;width:100%;font-size:12px}
+table.t th{background:var(--th);color:var(--dark);font-weight:500;text-align:left;padding:7px 8px;position:sticky;top:0;cursor:pointer;white-space:nowrap;border-bottom:1px solid var(--bd);user-select:none}
+table.t td{padding:6px 8px;border-bottom:1px solid #EEE;white-space:nowrap;max-width:280px;overflow:hidden;text-overflow:ellipsis}
+table.t tbody tr:nth-child(even){background:var(--zebra)}
+table.t tbody tr:hover{background:#EEF6FC}
+table.t tbody tr.sel{background:var(--sel)}
+.badge{display:inline-block;padding:2px 8px;border-radius:10px;font-size:10.5px;font-weight:500;color:#fff}
+.b-PRONTO{background:var(--green)}.b-ALERTA{background:#C98A00}.b-PENDENTE{background:var(--wine)}.b-ERRO{background:var(--red)}
+.banner{border-left:4px solid var(--pri);background:#F7FBFE;padding:9px 12px;border-radius:4px;margin-bottom:12px}
+.banner.warn{border-color:#C98A00;background:#FFFBEF}
+.log{font-family:Consolas,monospace;font-size:11.5px;background:#F7F7F7;border:1px solid var(--bd);border-radius:6px;padding:8px;height:200px;overflow:auto;white-space:pre-wrap}
+.prog{height:8px;background:#EEF3F7;border-radius:4px;overflow:hidden;margin:10px 0 6px}.prog>div{height:100%;width:0;background:var(--pri);transition:width .2s}
+.kv{display:grid;grid-template-columns:160px 1fr;gap:4px 10px;font-size:12.5px}.kv b{font-weight:500;color:var(--dark)}
+.modal{position:fixed;inset:0;background:rgba(0,40,70,.35);display:none;align-items:flex-start;justify-content:center;z-index:50;padding:30px 12px;overflow:auto}
+.modal.on{display:flex}
+.modal .box{background:#fff;border-radius:10px;max-width:980px;width:100%;border:1px solid var(--bd)}
+.modal .hd{background:var(--pri);color:#fff;padding:12px 16px;border-radius:10px 10px 0 0;display:flex;align-items:center;gap:10px}
+.modal .hd h3{font-size:17px}.modal .hd .x{margin-left:auto;background:none;border:none;color:#fff;font-size:22px;cursor:pointer}
+.modal .bd{padding:14px 16px}
+.preview b{font-weight:700}
+.preview{border:1px solid var(--bd);border-radius:6px;padding:12px;background:#fff;min-height:120px}
+pre.txt{background:#F7F7F7;border:1px solid var(--bd);border-radius:6px;padding:8px;max-height:280px;overflow:auto;font-size:11px}
+.ph span{display:inline-block;border:1px solid var(--bd);border-radius:10px;padding:2px 8px;margin:2px;font-size:11px;cursor:pointer;color:var(--dark)}
+.ph span:hover{border-color:var(--pri);color:var(--pri)}
+table.steps{border-collapse:collapse;width:100%;font-size:12px}table.steps td,table.steps th{border:1px solid var(--bd);padding:6px 8px;text-align:left;vertical-align:top}table.steps th{background:var(--th);color:var(--dark);font-weight:500}
+footer.ft{position:fixed;bottom:0;left:0;right:0;background:#F0F0F0;border-top:1px solid var(--bd);padding:5px 18px;font-size:11px;color:var(--muted);display:flex;justify-content:space-between;z-index:10}
+.chk{width:15px;height:15px;accent-color:var(--pri);cursor:pointer}
+.pasta{font-family:Consolas,monospace;font-size:12px;background:#F7F7F7;border:1px solid var(--bd);border-radius:6px;padding:6px 10px;display:inline-block;min-width:260px}
+</style>
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1>Envio de Férias ADP</h1>
+    <div class="sub">Separar · Renomear por CPF · Proteger com senha · Rascunhos .msg do Outlook &nbsp;|&nbsp; Sonova — Ferramentas de RH · v1.1</div>
+  </div>
+  <div class="libs" id="libs"></div>
+</header>
+<nav class="tabs" id="tabs">
+  <button data-tab="imp" class="on">1 · Importar</button>
+  <button data-tab="conf">2 · Conferência</button>
+  <button data-tab="mod">3 · Modelo de e-mail</button>
+  <button data-tab="ger">4 · Gerar rascunhos</button>
+  <span class="spacer"></span>
+  <button id="btnReset" title="Limpa PDFs, base e resultados (o modelo de e-mail fica salvo)">↺ Reiniciar</button>
+</nav>
+<main>
+<section class="tab on" id="tab-imp">
+  <div class="banner">Tudo é processado <b>localmente no navegador</b>: nenhum PDF ou base sai do seu computador. A senha de cada PDF é o <b>CPF do empregado</b> (só números), o mesmo padrão do envio de Informe/Férias em Python.</div>
+  <div class="grid2">
+    <div class="card">
+      <h2>① Recibos de férias (PDF da ADP)</h2>
+      <div class="drop" id="dropPdf">Arraste aqui o(s) PDF(s) de Aviso/Recibo de Férias<br><span class="small">ou clique para selecionar — pode carregar vários (ex.: Sonova, AB, AR...)</span></div>
+      <input type="file" id="inPdf" accept=".pdf" multiple hidden>
+      <div id="listaPdf" class="small" style="margin-top:10px"></div>
+    </div>
+    <div class="card">
+      <h2>② Base de ativos (obrigatória para os rascunhos)</h2>
+      <div class="drop" id="dropBase">Arraste aqui a Relação de Ativos / base com e-mail<br><span class="small">xlsx · xlsm · xls · xlsb · csv · txt — precisa ter CPF, Matrícula, Nome e E-mail</span></div>
+      <input type="file" id="inBase" accept=".xlsx,.xlsm,.xls,.xlsb,.csv,.txt" hidden>
+      <div id="infoBase" class="small" style="margin-top:10px"></div>
+      <div id="mapBox" style="display:none">
+        <div class="map" id="mapGrid"></div>
+        <div class="row" style="margin-top:10px"><button class="btn" id="btnAplicarMapa">Aplicar mapeamento e cruzar</button><span class="small muted">O mapeamento escolhido fica salvo para a próxima vez.</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="card">
+    <h2>Como funciona</h2>
+    <table class="steps">
+      <tr><th>Etapa</th><th>O que a ferramenta faz</th><th>Regra aplicada</th></tr>
+      <tr><td>Separar</td><td>Agrupa as páginas consecutivas do mesmo empregado (Aviso + Recibo + Abono)</td><td>Chave = matrícula da página; sem matrícula, a página acompanha o grupo anterior</td></tr>
+      <tr><td>Identificar</td><td>Extrai CPF, nome, matrícula, gozo, retorno, pagamento e líquido</td><td>CPF validado pelo dígito verificador; CNPJ é ignorado</td></tr>
+      <tr><td>Cruzar</td><td>Localiza o CPF na base de ativos e confere matrícula e nome</td><td>Divergência de matrícula/nome, CPF duplicado ou desligamento = ALERTA</td></tr>
+      <tr><td>Renomear</td><td>Arquivo do RH: CPF_00000000000_NOME.pdf</td><td>Anexo do e-mail sem CPF no nome (proteção de dado pessoal)</td></tr>
+      <tr><td>Proteger</td><td>Criptografa o anexo com senha = CPF</td><td>Padrão PDF RC4 128 bits</td></tr>
+      <tr><td>Rascunhos</td><td>Grava um <b>.msg do Outlook</b> por empregado direto na pasta escolhida — sem ZIP</td><td>Só linhas selecionadas com CPF e e-mail válido</td></tr>
+    </table>
+  </div>
+</section>
+
+<section class="tab" id="tab-conf">
+  <div id="bannerConf"></div>
+  <div class="kpis" id="kpis"></div>
+  <div class="card" style="padding:10px 12px">
+    <div class="row">
+      <input type="text" id="fBusca" placeholder="Buscar nome, CPF, matrícula, e-mail..." style="max-width:300px">
+      <select id="fStatus" style="max-width:160px"><option value="">Todos os status</option><option>PRONTO</option><option>ALERTA</option><option>PENDENTE</option><option>ERRO</option></select>
+      <select id="fEmpresa" style="max-width:280px"><option value="">Todas as empresas</option></select>
+      <span style="flex:1"></span>
+      <button class="btn sm green" id="btnSelProntos">Selecionar PRONTOS</button>
+      <button class="btn sm sec" id="btnSelVisiveis">Selecionar visíveis</button>
+      <button class="btn sm grey" id="btnSelLimpar">Limpar seleção</button>
+    </div>
+    <div class="small muted" style="margin-top:6px">Clique no cabeçalho para ordenar (^ crescente / v decrescente). <b>Duplo clique</b> na linha abre o detalhe, a prévia do e-mail e permite informar e-mail manual.</div>
+  </div>
+  <div class="tblwrap"><table class="t" id="tbl"><thead></thead><tbody></tbody></table></div>
+</section>
+
+<section class="tab" id="tab-mod">
+  <div class="grid2">
+    <div class="card">
+      <h2>Modelo do e-mail</h2>
+      <label class="f">Assunto</label><input type="text" id="mAssunto">
+      <label class="f">CC / Cópia (opcional, separe por ;)</label><input type="text" id="mCC">
+      <label class="f">Corpo (texto; links viram clicáveis; **texto** vira negrito)</label><textarea id="mCorpo"></textarea>
+      <div class="ph small" id="phs"></div>
+      <label class="f">Nome do anexo (sem CPF)</label><input type="text" id="mAnexo">
+      <div class="row" style="margin-top:10px">
+        <label class="row small"><input type="checkbox" class="chk" id="mProtAnexo"> Proteger anexo do e-mail com senha (CPF)</label>
+        <label class="row small"><input type="checkbox" class="chk" id="mProtSep"> Proteger também os PDFs separados (CPF_...)</label>
+      </div>
+      <div class="row" style="margin-top:12px"><button class="btn grey" id="btnRestaurar">↺ Restaurar modelo padrão</button><span class="small muted">Alterações salvas automaticamente neste navegador.</span></div>
+    </div>
+    <div class="card">
+      <h2>Prévia</h2>
+      <div class="small muted" id="pvQuem">Carregue os PDFs para ver a prévia com dados reais.</div>
+      <div class="kv" style="margin:8px 0"><b>Para</b><span id="pvPara">—</span><b>Assunto</b><span id="pvAssunto">—</span><b>Anexo</b><span id="pvAnexo">—</span></div>
+      <div class="preview" id="pvCorpo"></div>
+    </div>
+  </div>
+</section>
+
+<section class="tab" id="tab-ger">
+  <div id="bannerGer"></div>
+  <div class="grid2">
+    <div class="card">
+      <h2>Gerar direto na pasta (sem ZIP)</h2>
+      <div class="small muted" style="margin-bottom:8px">Escolha uma pasta <b>local</b> (ex.: C:\_RPA\Ferias). A ferramenta cria dentro dela a pasta <b>Ferias_AAAAMMDD_HHMM</b> com tudo pronto.</div>
+      <div class="row"><button class="btn lg green" id="gTudo">💾 Gerar tudo na pasta</button><span class="pasta" id="pastaAtual">nenhuma pasta escolhida</span></div>
+      <table class="steps" style="margin-top:10px">
+        <tr><th>Subpasta</th><th>Conteúdo</th></tr>
+        <tr><td>Rascunhos_MSG</td><td>1 arquivo .msg por empregado: destinatário, assunto, corpo e PDF protegido anexado</td></tr>
+        <tr><td>PDF_separados_CPF</td><td>CPF_00000000000_NOME.pdf para o arquivo do RH</td></tr>
+        <tr><td>(raiz)</td><td>Conferencia_Ferias.xlsx com status, e-mail usado e observações</td></tr>
+      </table>
+      <div class="row" style="margin-top:10px">
+        <button class="btn" id="gMsg">Só rascunhos .msg</button>
+        <button class="btn" id="gSep">Só PDFs separados</button>
+        <button class="btn sec" id="gXlsx">Conferência (Excel)</button>
+        <button class="btn grey" id="gCsv">Conferência (CSV)</button>
+      </div>
+      <div class="prog"><div id="progBar"></div></div>
+      <div class="small muted" id="progTxt">—</div>
+    </div>
+    <div class="card">
+      <h2>Levar os rascunhos para o Outlook</h2>
+      <table class="steps">
+        <tr><th>Passo</th><th>Ação</th></tr>
+        <tr><td>1</td><td>Abra a pasta <b>Rascunhos_MSG</b> no Explorer e selecione todos (Ctrl+A).</td></tr>
+        <tr><td>2</td><td><b>Arraste</b> os arquivos para a pasta <b>Rascunhos</b> do Outlook (painel de pastas à esquerda).</td></tr>
+        <tr><td>3</td><td>No Outlook, confira os rascunhos e envie. Alternativa: dê duplo clique num .msg para abri-lo já como mensagem editável.</td></tr>
+      </table>
+      <div class="small muted" style="margin-top:8px">Se o navegador não permitir escolher pasta, os arquivos são baixados um a um na pasta Downloads (o Edge pede uma vez para permitir vários downloads).</div>
+    </div>
+  </div>
+  <div class="card"><h2>Log</h2><div class="log" id="log"></div></div>
+</section>
+</main>
+
+<div class="modal" id="modal"><div class="box">
+  <div class="hd"><h3 id="mdTitulo">Detalhe</h3><button class="x" id="mdFechar" title="Fechar (Esc)">×</button></div>
+  <div class="bd" id="mdCorpo"></div>
+</div></div>
+
+<footer class="ft"><span>Processamento local · nenhum dado pessoal é salvo no navegador (somente o modelo de e-mail e o mapeamento)</span><span>Anderson Souza</span></footer>
+<script>
+/* ===================== NÚCLEO (texto, CPF, MD5/RC4, criptografia PDF, HTML do e-mail) ===================== */
+const Core = (() => {
+  const onlyDigits = v => String(v ?? '').replace(/\D/g, '');
+  const normCPF = v => { const d = onlyDigits(v); return d ? d.padStart(11, '0').slice(-11) : ''; };
+  function validCPF(c) {
+    c = normCPF(c); if (c.length !== 11 || /^(\d)\1{10}$/.test(c)) return false;
+    let s = 0; for (let i = 0; i < 9; i++) s += +c[i] * (10 - i);
+    let d1 = (s * 10) % 11; if (d1 === 10) d1 = 0; if (d1 !== +c[9]) return false;
+    s = 0; for (let i = 0; i < 10; i++) s += +c[i] * (11 - i);
+    let d2 = (s * 10) % 11; if (d2 === 10) d2 = 0; return d2 === +c[10];
+  }
+  const fmtCPF = c => { c = normCPF(c); return c.length === 11 ? `${c.slice(0,3)}.${c.slice(3,6)}.${c.slice(6,9)}-${c.slice(9)}` : c; };
+  const semAcento = s => String(s ?? '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '');
+  const normTxt = s => semAcento(s).toUpperCase().replace(/[^A-Z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+  const nomeArquivo = s => semAcento(s).toUpperCase().replace(/[^\w\s-]/g, '').replace(/\s+/g, '_').replace(/_+/g, '_').replace(/^_|_$/g, '');
+  const validEmail = e => /^[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}$/.test(String(e || '').trim());
+  const brNum = s => { if (s == null || s === '') return null; const n = parseFloat(String(s).replace(/\./g, '').replace(',', '.')); return isNaN(n) ? null : n; };
+
+  /* ---------- leitura de página ADP (Aviso / Recibo de Férias / Abono) ---------- */
+  function parsePagina(texto) {
+    const t = String(texto || '').replace(/\u00a0/g, ' ');
+    const compacto = semAcento(t).toUpperCase().replace(/\s+/g, '');
+    let tipo = 'Outro';
+    if (compacto.includes('AVISODEFERIAS')) tipo = 'Aviso';
+    else if (compacto.includes('RECIBODEABONO')) tipo = 'Recibo abono';
+    else if (compacto.includes('RECIBODEFERIAS')) tipo = 'Recibo';
+    const m = (re, g = 1) => { const r = t.match(re); return r ? r[g].trim() : ''; };
+    const out = { tipo };
+    out.matricula = m(/MATR[IÍ]CULA[.\s]*:\s*(\d{1,12})/i);
+    let cpf = '';
+    const rc = t.match(/\bCPF[.\s]*:\s*([\d.\-\/ ]{11,20})/i);
+    if (rc) { const d = onlyDigits(rc[1]).slice(0, 11); if (validCPF(d)) cpf = d; }
+    if (!cpf) {
+      const semCnpj = t.replace(/\d{2}\.\d{3}\.\d{3}\/\d{4}-\d{2}/g, ' ');
+      for (const x of semCnpj.matchAll(/(?<![\d.\-])\d{3}\.?\d{3}\.?\d{3}-?\d{2}(?![\d.\-])/g)) { if (validCPF(x[0])) { cpf = normCPF(x[0]); out.cpfOrigem = 'sem rótulo'; break; } }
+    }
+    out.cpf = cpf;
+    let nome = m(/\bNOME[.\s]*:[ \t]*([^\n]+)/i);
+    nome = nome.split(/\s+MATR[IÍ]CULA|\s+[A-ZÀ-Ú]{2,}[.]*\s*:/i)[0];
+    out.nome = nome.replace(/[^A-Za-zÀ-ÿ' ]/g, ' ').replace(/\s+/g, ' ').trim();
+    const l1 = t.split('\n').map(s => s.trim()).filter(Boolean);
+    out.empresa = (l1[0] || '').replace(/C\.?N\.?P\.?J.*$/i, '').trim();
+    out.cnpj = m(/C\.?N\.?P\.?J\.?\s*[:.]?\s*(\d{2}\.\d{3}\.\d{3}\/\d{4}-\d{2})/i);
+    let g = t.match(/Gozo[.\s]*:\s*(\d{2}\/\d{2}\/\d{4})\s*a\s*(\d{2}\/\d{2}\/\d{4})/i)
+         || t.match(/f[ée]rias\s+de\s+(\d{2}\/\d{2}\/\d{4})\s+at[ée]\s+(\d{2}\/\d{2}\/\d{4})/i);
+    out.inicio = g ? g[1] : ''; out.fim = g ? g[2] : '';
+    let a = t.match(/Aquisitivo[.\s]*:\s*(\d{2}\/\d{2}\/\d{4})\s*a\s*(\d{2}\/\d{2}\/\d{4})/i)
+         || t.match(/per[íi]odo\s+aquisitivo\s+de\s+(\d{2}\/\d{2}\/\d{4})\s+a\s+(\d{2}\/\d{2}\/\d{4})/i);
+    out.aquisitivo = a ? `${a[1]} a ${a[2]}` : '';
+    out.dias = m(/Dias\s+Gozados\s*:\s*(\d+)/i).replace(/^0+(?=\d)/, '');
+    out.diasAbono = m(/Dias\s+(?:de\s+)?Abono\s*:\s*(\d+)/i).replace(/^0+(?=\d)/, '');
+    out.retorno = m(/Data\s+Retorno[.\s]*:\s*(\d{2}\/\d{2}\/\d{4})/i);
+    out.pagamento = m(/a\s+partir\s+de\s+(\d{2}\/\d{2}\/\d{4})/i);
+    out.liquido = m(/L[íi]quido\s*:\s*\**\s*([\d.]+,\d{2})/i);
+    return out;
+  }
+
+  /* agrupa páginas consecutivas do mesmo empregado (matrícula; na falta, CPF) */
+  function agruparPaginas(paginas) {
+    const docs = []; let cur = null;
+    paginas.forEach((p, i) => {
+      const chave = p.matricula ? 'M' + parseInt(p.matricula, 10) : (p.cpf ? 'C' + p.cpf : null);
+      if (cur && (chave === null || chave === cur.chave || cur.chave === null)) { cur.paginas.push(i); if (chave && !cur.chave) cur.chave = chave; }
+      else { cur = { chave, paginas: [i] }; docs.push(cur); }
+    });
+    return docs.map(d => {
+      const pgs = d.paginas.map(i => paginas[i]);
+      const first = k => (pgs.find(p => p[k]) || {})[k] || '';
+      const cpfs = [...new Set(pgs.map(p => p.cpf).filter(Boolean))];
+      const nomes = [...new Set(pgs.map(p => normTxt(p.nome)).filter(Boolean))];
+      return {
+        paginas: d.paginas, tipos: pgs.map(p => p.tipo),
+        matricula: first('matricula'), cpf: cpfs[0] || '', cpfConflito: cpfs.length > 1, cpfs,
+        nome: (pgs.find(p => p.tipo === 'Recibo' && p.nome) || pgs.find(p => p.nome) || {}).nome || '',
+        nomeConflito: nomes.length > 1, empresa: first('empresa'), cnpj: first('cnpj'),
+        inicio: first('inicio'), fim: first('fim'), aquisitivo: first('aquisitivo'), dias: first('dias'),
+        diasAbono: first('diasAbono'), retorno: first('retorno'), pagamento: first('pagamento'), liquido: first('liquido'),
+        cpfSemRotulo: pgs.some(p => p.cpfOrigem === 'sem rótulo')
+      };
+    });
+  }
+
+  /* ---------- MD5 / RC4 ---------- */
+  const _K = new Uint32Array(64).map((_, i) => Math.floor(Math.abs(Math.sin(i + 1)) * 4294967296) >>> 0);
+  const _S = [7,12,17,22,7,12,17,22,7,12,17,22,7,12,17,22,5,9,14,20,5,9,14,20,5,9,14,20,5,9,14,20,4,11,16,23,4,11,16,23,4,11,16,23,4,11,16,23,6,10,15,21,6,10,15,21,6,10,15,21,6,10,15,21];
+  function md5(bytes) {
+    const len = bytes.length, buf = new Uint8Array((((len + 8) >>> 6) + 1) * 64);
+    buf.set(bytes); buf[len] = 0x80;
+    const dv = new DataView(buf.buffer), bits = len * 8;
+    dv.setUint32(buf.length - 8, bits >>> 0, true); dv.setUint32(buf.length - 4, Math.floor(bits / 4294967296), true);
+    let a0 = 0x67452301, b0 = 0xefcdab89, c0 = 0x98badcfe, d0 = 0x10325476;
+    for (let off = 0; off < buf.length; off += 64) {
+      let A = a0, B = b0, C = c0, D = d0;
+      for (let i = 0; i < 64; i++) {
+        let F, g;
+        if (i < 16) { F = (B & C) | (~B & D); g = i; }
+        else if (i < 32) { F = (D & B) | (~D & C); g = (5 * i + 1) % 16; }
+        else if (i < 48) { F = B ^ C ^ D; g = (3 * i + 5) % 16; }
+        else { F = C ^ (B | ~D); g = (7 * i) % 16; }
+        F = (F + A + _K[i] + dv.getUint32(off + g * 4, true)) >>> 0;
+        A = D; D = C; C = B; B = (B + ((F << _S[i]) | (F >>> (32 - _S[i])))) >>> 0;
+      }
+      a0 = (a0 + A) >>> 0; b0 = (b0 + B) >>> 0; c0 = (c0 + C) >>> 0; d0 = (d0 + D) >>> 0;
+    }
+    const out = new Uint8Array(16), o = new DataView(out.buffer);
+    o.setUint32(0, a0, true); o.setUint32(4, b0, true); o.setUint32(8, c0, true); o.setUint32(12, d0, true);
+    return out;
+  }
+  function rc4(key, data) {
+    const s = new Uint8Array(256); for (let i = 0; i < 256; i++) s[i] = i;
+    for (let i = 0, j = 0; i < 256; i++) { j = (j + s[i] + key[i % key.length]) & 255; const t = s[i]; s[i] = s[j]; s[j] = t; }
+    const out = new Uint8Array(data.length);
+    for (let k = 0, i = 0, j = 0; k < data.length; k++) {
+      i = (i + 1) & 255; j = (j + s[i]) & 255; const t = s[i]; s[i] = s[j]; s[j] = t;
+      out[k] = data[k] ^ s[(s[i] + s[j]) & 255];
+    }
+    return out;
+  }
+  const cat = (...arrs) => { const n = arrs.reduce((a, b) => a + b.length, 0), r = new Uint8Array(n); let o = 0; for (const a of arrs) { r.set(a, o); o += a.length; } return r; };
+  const hex = b => Array.from(b, x => x.toString(16).padStart(2, '0')).join('');
+  const PAD = new Uint8Array([0x28,0xBF,0x4E,0x5E,0x4E,0x75,0x8A,0x41,0x64,0x00,0x4E,0x56,0xFF,0xFA,0x01,0x08,0x2E,0x2E,0x00,0xB6,0xD0,0x68,0x3E,0x80,0x2F,0x0C,0xA9,0xFE,0x64,0x53,0x69,0x7A]);
+  const padPw = pw => { const b = new Uint8Array(Array.from(String(pw)).slice(0, 32).map(c => c.charCodeAt(0) & 255)); return cat(b, PAD.slice(0, 32 - b.length)); };
+
+  /* Criptografia padrão PDF (Standard Security Handler V2/R3, RC4 128 bits) sobre um PDFDocument do pdf-lib. Salvar com useObjectStreams:false. */
+  function criptografarPdfDoc(doc, senhaUsuario, senhaDono) {
+    const L = (typeof PDFLib !== 'undefined') ? PDFLib : require('pdf-lib');
+    const { PDFDict, PDFArray, PDFString, PDFHexString, PDFStream, PDFRawStream } = L;
+    const ctx = doc.context;
+    const id0 = new Uint8Array(16); (globalThis.crypto || require('crypto').webcrypto).getRandomValues(id0);
+    const P = -4, Pb = new Uint8Array(4); new DataView(Pb.buffer).setInt32(0, P, true);
+    let h = md5(padPw(senhaDono || senhaUsuario)); for (let i = 0; i < 50; i++) h = md5(h);
+    let O = rc4(h, padPw(senhaUsuario)); for (let i = 1; i <= 19; i++) O = rc4(h.map(x => x ^ i), O);
+    let key = md5(cat(padPw(senhaUsuario), O, Pb, id0)); for (let i = 0; i < 50; i++) key = md5(key.slice(0, 16));
+    let U = rc4(key, md5(cat(PAD, id0))); for (let i = 1; i <= 19; i++) U = rc4(key.map(x => x ^ i), U);
+    U = cat(U, new Uint8Array(16));
+    const chaveObj = (n, g) => md5(cat(key, new Uint8Array([n & 255, (n >> 8) & 255, (n >> 16) & 255, g & 255, (g >> 8) & 255]))).slice(0, 16);
+    const encStr = (k, s) => PDFHexString.of(hex(rc4(k, s.asBytes())));
+    const walk = (k, o) => {
+      if (o instanceof PDFDict) { for (const [nm, v] of o.entries()) { const nv = walk(k, v); if (nv !== v) o.set(nm, nv); } return o; }
+      if (o instanceof PDFArray) { for (let i = 0; i < o.size(); i++) { const v = o.get(i), nv = walk(k, v); if (nv !== v) o.set(i, nv); } return o; }
+      if (o instanceof PDFString || o instanceof PDFHexString) return encStr(k, o);
+      return o;
+    };
+    for (const [ref, obj] of ctx.enumerateIndirectObjects()) {
+      const k = chaveObj(ref.objectNumber, ref.generationNumber);
+      if (obj instanceof PDFStream) {
+        walk(k, obj.dict);
+        const conteudo = obj instanceof PDFRawStream ? obj.contents : obj.getContents();
+        ctx.assign(ref, PDFRawStream.of(obj.dict, rc4(k, conteudo)));
+      } else if (obj instanceof PDFString || obj instanceof PDFHexString) ctx.assign(ref, encStr(k, obj));
+      else walk(k, obj);
+    }
+    const enc = ctx.obj({ Filter: 'Standard', V: 2, R: 3, Length: 128, P, O: PDFHexString.of(hex(O)), U: PDFHexString.of(hex(U)) });
+    ctx.trailerInfo.Encrypt = ctx.register(enc);
+    ctx.trailerInfo.ID = ctx.obj([PDFHexString.of(hex(id0)), PDFHexString.of(hex(id0))]);
+  }
+
+  function corpoParaHtml(corpo) {
+    const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    let t = esc(String(corpo || '').replace(/\r\n?/g, '\n'));
+    t = t.replace(/https?:\/\/[^\s<]+[^\s<.,;:!?)\]]/g, u => `<a href="${u}">${u}</a>`);
+    t = t.replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\n/g, '<br>\n');
+    return `<html><head><meta charset="utf-8"></head><body><div style="font-family:Calibri,Arial,sans-serif;font-size:11pt;color:#000000;">${t}</div></body></html>`;
+  }
+  const corpoParaTexto = corpo => String(corpo || '').replace(/\*\*(.+?)\*\*/g, '$1').replace(/\r?\n/g, '\r\n');
+  return { onlyDigits, normCPF, validCPF, fmtCPF, semAcento, normTxt, nomeArquivo, validEmail, brNum, parsePagina, agruparPaginas, md5, rc4, criptografarPdfDoc, corpoParaHtml, corpoParaTexto };
+})();
+
+
+/* ===================== Gerador .MSG (Outlook) — CFB + MS-OXMSG, sem dependências ===================== */
+const MsgWriter = (() => {
+  const FREE = 0xFFFFFFFF, END = 0xFFFFFFFE, FATSECT = 0xFFFFFFFD, NOSTREAM = 0xFFFFFFFF;
+  const u16 = s => { const b = new Uint8Array(s.length * 2); for (let i = 0; i < s.length; i++) { const c = s.charCodeAt(i); b[2 * i] = c & 255; b[2 * i + 1] = c >> 8; } return b; };
+  const u16z = s => { const b = new Uint8Array(s.length * 2 + 2); b.set(u16(s)); return b; };
+  const cat = arrs => { const n = arrs.reduce((a, b) => a + b.length, 0), r = new Uint8Array(n); let o = 0; for (const a of arrs) { r.set(a, o); o += a.length; } return r; };
+  const cmpNome = (a, b) => { if (a.length !== b.length) return a.length - b.length; const A = a.toUpperCase(), B = b.toUpperCase(); return A < B ? -1 : A > B ? 1 : 0; };
+
+  /* ---- Compound File Binary v3 (setores 512 / mini setores 64) ---- */
+  function cfb(raiz) {
+    const ents = [];
+    const add = (no, tipo) => { ents.push({ no, tipo, l: NOSTREAM, r: NOSTREAM, c: NOSTREAM, ini: END, tam: 0 }); return ents.length - 1; };
+    const montar = (no, idx) => {
+      const filhos = (no.filhos || []).slice().sort((a, b) => cmpNome(a.nome, b.nome));
+      const ids = filhos.map(f => add(f, f.filhos ? 1 : 2));
+      filhos.forEach((f, k) => { if (f.filhos) montar(f, ids[k]); });
+      const arv = (lo, hi) => { if (lo > hi) return NOSTREAM; const m = (lo + hi) >> 1; ents[ids[m]].l = arv(lo, m - 1); ents[ids[m]].r = arv(m + 1, hi); return ids[m]; };
+      ents[idx].c = arv(0, ids.length - 1);
+    };
+    montar(raiz, add(raiz, 5));
+    const mini = [], miniFat = [];
+    for (const e of ents) if (e.tipo === 2) {
+      const d = e.no.dados || new Uint8Array(0); e.tam = d.length;
+      if (!d.length) { e.ini = END; continue; }
+      if (d.length < 4096) {
+        const n = Math.ceil(d.length / 64), ini = miniFat.length;
+        for (let k = 0; k < n; k++) miniFat.push(k === n - 1 ? END : ini + k + 1);
+        const p = new Uint8Array(n * 64); p.set(d); mini.push(p); e.ini = ini; e.mini = true;
+      }
+    }
+    const miniBytes = cat(mini);
+    const nDir = Math.ceil(ents.length / 4), nMiniFat = Math.ceil(miniFat.length / 128), nMiniStr = Math.ceil(miniBytes.length / 512);
+    const grandes = ents.filter(e => e.tipo === 2 && !e.mini && e.tam > 0);
+    const nDados = nDir + nMiniFat + nMiniStr + grandes.reduce((a, e) => a + Math.ceil(e.tam / 512), 0);
+    let nFat = 1; while (nFat * 128 < nDados + nFat) nFat++;
+    if (nFat > 109) throw new Error('Mensagem grande demais para o gerador .msg (limite aprox. 6 MB).');
+    const fat = new Array(nFat * 128).fill(FREE); let s = 0;
+    const cadeia = n => { const ini = s; for (let k = 0; k < n; k++) { fat[s] = k === n - 1 ? END : s + 1; s++; } return n ? ini : END; };
+    const dirIni = cadeia(nDir), miniFatIni = cadeia(nMiniFat), miniStrIni = cadeia(nMiniStr);
+    for (const e of grandes) e.ini = cadeia(Math.ceil(e.tam / 512));
+    const fatIni = s; for (let k = 0; k < nFat; k++) fat[s++] = FATSECT;
+    ents[0].ini = nMiniStr ? miniStrIni : END; ents[0].tam = miniBytes.length;
+    const out = new Uint8Array(512 + s * 512), dv = new DataView(out.buffer), off = sec => 512 + sec * 512;
+    out.set([0xD0, 0xCF, 0x11, 0xE0, 0xA1, 0xB1, 0x1A, 0xE1], 0);
+    dv.setUint16(24, 0x003E, true); dv.setUint16(26, 3, true); dv.setUint16(28, 0xFFFE, true); dv.setUint16(30, 9, true); dv.setUint16(32, 6, true);
+    dv.setUint32(44, nFat, true); dv.setUint32(48, dirIni, true); dv.setUint32(56, 4096, true);
+    dv.setUint32(60, nMiniFat ? miniFatIni : END, true); dv.setUint32(64, nMiniFat, true); dv.setUint32(68, END, true); dv.setUint32(72, 0, true);
+    for (let k = 0; k < 109; k++) dv.setUint32(76 + 4 * k, k < nFat ? fatIni + k : FREE, true);
+    for (let i = 0; i < nDir * 4; i++) {
+      const o = off(dirIni) + i * 128, e = ents[i];
+      if (!e) { dv.setUint32(o + 68, NOSTREAM, true); dv.setUint32(o + 72, NOSTREAM, true); dv.setUint32(o + 76, NOSTREAM, true); continue; }
+      const nome = (e.tipo === 5 ? 'Root Entry' : e.no.nome).slice(0, 31);
+      out.set(u16(nome), o); dv.setUint16(o + 64, (nome.length + 1) * 2, true);
+      out[o + 66] = e.tipo; out[o + 67] = 1;
+      dv.setUint32(o + 68, e.l, true); dv.setUint32(o + 72, e.r, true); dv.setUint32(o + 76, e.c, true);
+      if (e.no.clsid) out.set(e.no.clsid, o + 80);
+      dv.setUint32(o + 116, e.tipo === 1 ? 0 : e.ini, true); dv.setUint32(o + 120, e.tipo === 1 ? 0 : e.tam, true);
+    }
+    for (let k = 0; k < nMiniFat * 128; k++) dv.setUint32(off(miniFatIni) + 4 * k, k < miniFat.length ? miniFat[k] : FREE, true);
+    if (nMiniStr) out.set(miniBytes, off(miniStrIni));
+    for (const e of grandes) out.set(e.no.dados, off(e.ini));
+    for (let k = 0; k < fat.length; k++) dv.setUint32(off(fatIni) + 4 * k, fat[k], true);
+    return out;
+  }
+
+  /* ---- propriedades MAPI ---- */
+  const T = { I4: 0x0003, BOOL: 0x000B, TIME: 0x0040, STR: 0x001F, BIN: 0x0102 };
+  function props(lista, cabecalho) {
+    const filhos = [], linhas = [];
+    for (const [id, tipo, val] of lista) {
+      const tag = ((id << 16) | tipo) >>> 0, e = new Uint8Array(16), dv = new DataView(e.buffer);
+      dv.setUint32(0, tag, true); dv.setUint32(4, 6, true);
+      if (tipo === T.STR || tipo === T.BIN) {
+        const d = tipo === T.STR ? u16(String(val ?? '')) : val;
+        dv.setUint32(8, tipo === T.STR ? d.length + 2 : d.length, true);
+        filhos.push({ nome: '__substg1.0_' + tag.toString(16).toUpperCase().padStart(8, '0'), dados: d });
+      } else if (tipo === T.TIME) dv.setBigUint64(8, val, true);
+      else dv.setUint32(8, val >>> 0, true);
+      linhas.push(e);
+    }
+    filhos.push({ nome: '__properties_version1.0', dados: cat([cabecalho, ...linhas]) });
+    return filhos;
+  }
+  const filetime = d => BigInt(d.getTime()) * 10000n + 116444736000000000n;
+  const ONEOFF_UID = [0x81, 0x2B, 0x1F, 0xA4, 0xBE, 0xA3, 0x10, 0x19, 0x9D, 0x6E, 0x00, 0xDD, 0x01, 0x0F, 0x54, 0x02];
+  const oneOff = (nome, email) => cat([new Uint8Array(4), new Uint8Array(ONEOFF_UID), new Uint8Array([0, 0, 0x01, 0x90]), u16z(nome), u16z('SMTP'), u16z(email)]);
+
+  /* Rascunho .msg (MSGFLAG_UNSENT): abre no Outlook como mensagem editável; arrastado para Rascunhos vira rascunho. */
+  function criar({ para = [], cc = [], assunto = '', texto = '', html = '', anexos = [] }) {
+    const agora = filetime(new Date());
+    const rec = [...para.map(e => [e, 1]), ...cc.map(e => [e, 2])].filter(x => x[0]);
+    const filhos = [{ nome: '__nameid_version1.0', filhos: ['00020102', '00030102', '00040102'].map(t => ({ nome: '__substg1.0_' + t, dados: new Uint8Array(0) })) }];
+    rec.forEach(([email, tipo], i) => filhos.push({ nome: '__recip_version1.0_#' + i.toString(16).toUpperCase().padStart(8, '0'), filhos: props([
+      [0x0C15, T.I4, tipo], [0x3000, T.I4, i], [0x0FFE, T.I4, 6], [0x3900, T.I4, 0],
+      [0x3001, T.STR, email], [0x3002, T.STR, 'SMTP'], [0x3003, T.STR, email], [0x39FE, T.STR, email], [0x5FF6, T.STR, email],
+      [0x0FFF, T.BIN, oneOff(email, email)], [0x3FF9, T.BIN, oneOff(email, email)]
+    ], new Uint8Array(8)) }));
+    anexos.forEach((a, i) => filhos.push({ nome: '__attach_version1.0_#' + i.toString(16).toUpperCase().padStart(8, '0'), filhos: props([
+      [0x3705, T.I4, 1], [0x0E21, T.I4, i], [0x370B, T.I4, 0xFFFFFFFF], [0x0FFE, T.I4, 7], [0x0E20, T.I4, a.dados.length],
+      [0x3701, T.BIN, a.dados], [0x3704, T.STR, a.nome], [0x3707, T.STR, a.nome], [0x3001, T.STR, a.nome],
+      [0x3703, T.STR, (a.nome.match(/\.[^.]+$/) || [''])[0]], [0x370E, T.STR, a.mime || 'application/pdf'], [0x3007, T.TIME, agora], [0x3008, T.TIME, agora]
+    ], new Uint8Array(8)) }));
+    const cab = new Uint8Array(32), dv = new DataView(cab.buffer);
+    dv.setUint32(8, rec.length, true); dv.setUint32(12, anexos.length, true); dv.setUint32(16, rec.length, true); dv.setUint32(20, anexos.length, true);
+    const lista = [
+      [0x001A, T.STR, 'IPM.Note'], [0x0037, T.STR, assunto], [0x0E1D, T.STR, assunto], [0x0070, T.STR, assunto],
+      [0x0E07, T.I4, 8 | (anexos.length ? 0x10 : 0)], [0x0E1B, T.BOOL, anexos.length ? 1 : 0], [0x0017, T.I4, 1], [0x0036, T.I4, 0],
+      [0x340D, T.I4, 0x00040000], [0x3FDE, T.I4, 65001], [0x3FFD, T.I4, 65001], [0x5909, T.I4, 2], [0x1016, T.I4, 3],
+      [0x0E04, T.STR, para.join('; ')], [0x0E03, T.STR, cc.join('; ')], [0x1000, T.STR, texto], [0x3007, T.TIME, agora], [0x3008, T.TIME, agora]
+    ];
+    if (html) lista.push([0x1013, T.BIN, new TextEncoder().encode(html)]);
+    filhos.push(...props(lista, cab));
+    return cfb({ nome: 'Root Entry', filhos, clsid: new Uint8Array([0x0B, 0x0D, 0x02, 0x00, 0, 0, 0, 0, 0xC0, 0, 0, 0, 0, 0, 0, 0x46]) });
+  }
+  return { criar };
+})();
+
+
+/* ===================== XLSX mínimo (leitura .xlsx/.xlsm e escrita Calibri Light 8) ===================== */
+const MiniXlsx = (() => {
+  const colIdx = ref => { const m = /^([A-Z]+)/.exec(ref); let n = 0; for (const ch of m[1]) n = n * 26 + ch.charCodeAt(0) - 64; return n - 1; };
+  const colLet = i => { let s = ''; i++; while (i > 0) { const r = (i - 1) % 26; s = String.fromCharCode(65 + r) + s; i = Math.floor((i - 1) / 26); } return s; };
+  const xesc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/[\x00-\x08\x0B\x0C\x0E-\x1F]/g, '');
+  async function ler(buf) {
+    const zip = await JSZip.loadAsync(buf), dp = new DOMParser();
+    const xml = async p => { const f = zip.file(p); return f ? dp.parseFromString(await f.async('string'), 'application/xml') : null; };
+    const ss = []; const sx = await xml('xl/sharedStrings.xml');
+    if (sx) for (const si of sx.getElementsByTagName('si')) ss.push([...si.getElementsByTagName('t')].map(t => t.textContent).join(''));
+    const wb = await xml('xl/workbook.xml'), rels = await xml('xl/_rels/workbook.xml.rels'), relMap = {};
+    for (const r of rels.getElementsByTagName('Relationship')) relMap[r.getAttribute('Id')] = r.getAttribute('Target');
+    const abas = [];
+    for (const s of wb.getElementsByTagName('sheet')) {
+      const rid = s.getAttribute('r:id') || s.getAttributeNS('http://schemas.openxmlformats.org/officeDocument/2006/relationships', 'id');
+      let alvo = (relMap[rid] || '').replace(/^\//, ''); if (!alvo.startsWith('xl/')) alvo = 'xl/' + alvo;
+      const sh = await xml(alvo); if (!sh) continue;
+      const linhas = [];
+      for (const row of sh.getElementsByTagName('row')) {
+        const r = parseInt(row.getAttribute('r'), 10) - 1, arr = [];
+        for (const c of row.getElementsByTagName('c')) {
+          const t = c.getAttribute('t'), v = c.getElementsByTagName('v')[0];
+          let val = '';
+          if (t === 's') val = ss[parseInt(v?.textContent, 10)] ?? '';
+          else if (t === 'inlineStr') val = [...c.getElementsByTagName('t')].map(x => x.textContent).join('');
+          else val = v ? v.textContent : '';
+          arr[colIdx(c.getAttribute('r'))] = val;
+        }
+        linhas[r] = Array.from(arr, x => x ?? '');
+      }
+      abas.push({ nome: s.getAttribute('name'), linhas: Array.from(linhas, x => x || []) });
+    }
+    return abas;
+  }
+  async function escrever(abas) {
+    const zip = new JSZip();
+    zip.file('[Content_Types].xml', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/>${abas.map((a, i) => `<Override PartName="/xl/worksheets/sheet${i + 1}.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>`).join('')}</Types>`);
+    zip.file('_rels/.rels', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>`);
+    zip.file('xl/workbook.xml', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets>${abas.map((a, i) => `<sheet name="${xesc(a.nome)}" sheetId="${i + 1}" r:id="rId${i + 1}"/>`).join('')}</sheets></workbook>`);
+    zip.file('xl/_rels/workbook.xml.rels', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${abas.map((a, i) => `<Relationship Id="rId${i + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet${i + 1}.xml"/>`).join('')}<Relationship Id="rId${abas.length + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>`);
+    zip.file('xl/styles.xml', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><fonts count="2"><font><sz val="8"/><name val="Calibri Light"/><family val="2"/></font><font><b/><sz val="8"/><name val="Calibri Light"/><family val="2"/></font></fonts><fills count="2"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill></fills><borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="3"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="0" fontId="1" fillId="0" borderId="0" xfId="0" applyFont="1"/><xf numFmtId="4" fontId="0" fillId="0" borderId="0" xfId="0" applyNumberFormat="1"/></cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>`);
+    abas.forEach((a, i) => {
+      const ult = colLet(a.cab.length - 1), n = a.linhas.length + 1;
+      const cel = (v, r, c, s) => {
+        const ref = colLet(c) + r;
+        if (typeof v === 'number' && isFinite(v)) return `<c r="${ref}" s="${s ?? 2}"><v>${v}</v></c>`;
+        return `<c r="${ref}" t="inlineStr"${s ? ` s="${s}"` : ''}><is><t xml:space="preserve">${xesc(v)}</t></is></c>`;
+      };
+      const rows = [`<row r="1">${a.cab.map((h, c) => cel(String(h), 1, c, 1)).join('')}</row>`]
+        .concat(a.linhas.map((l, r) => `<row r="${r + 2}">${l.map((v, c) => cel(v ?? '', r + 2, c)).join('')}</row>`));
+      const cols = a.cab.map((h, c) => `<col min="${c + 1}" max="${c + 1}" width="${(a.larguras && a.larguras[c]) || 14}" customWidth="1"/>`).join('');
+      zip.file(`xl/worksheets/sheet${i + 1}.xml`, `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetViews><sheetView workbookViewId="0"><pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/></sheetView></sheetViews><cols>${cols}</cols><sheetData>${rows.join('')}</sheetData><autoFilter ref="A1:${ult}${n}"/></worksheet>`);
+    });
+    return zip.generateAsync({ type: 'uint8array' });
+  }
+  return { ler, escrever };
+})();
+
+/* ===================== APLICAÇÃO ===================== */
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const tick = () => new Promise(r => setTimeout(r, 0));
+const CFG_KEY = 'sonova_envio_ferias_cfg_v1';
+const PADRAO = {
+  assunto: 'Aviso e Recibo de Férias - Matrícula {matricula} - {nome}',
+  cc: '',
+  corpo: 'Olá {primeiro_nome},\n\nSegue em anexo o seu aviso e recibo de férias referente ao período de **{inicio} a {fim}**, com retorno em **{retorno}**.\n\nO arquivo está protegido.\nSenha: seu CPF (somente números, sem ponto e sem traço).\n\nFavor devolver assinado via Formulário abaixo.\nhttps://forms.office.com/e/N6pMH6xck7\n\nEm caso de dúvidas, entre em contato com o RH.\n\nAtenciosamente,\nRecursos Humanos',
+  anexo: 'FERIAS_{nome}_{inicio}',
+  protAnexo: true, protSep: false, mapPref: {}
+};
+const PLACEHOLDERS = ['nome', 'primeiro_nome', 'matricula', 'inicio', 'fim', 'retorno', 'dias', 'pagamento', 'aquisitivo', 'empresa', 'liquido'];
+const LIBS = {
+  pdfjs: ['https://cdn.jsdelivr.net/npm/pdfjs-dist@5.4.296/build/pdf.min.mjs', 'https://unpkg.com/pdfjs-dist@5.4.296/build/pdf.min.mjs'],
+  pdflib: ['https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js', 'https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js'],
+  jszip: ['https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js', 'https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js'],
+  xlsx: ['https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js', 'https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js']
+};
+const S = { arquivos: [], docs: [], base: null, sort: { k: 'id', dir: 1 }, cfg: null, libs: { pdfjs: null, pdflib: null, jszip: null, xlsx: null } };
+
+function carregarCfg() { try { S.cfg = Object.assign({}, PADRAO, JSON.parse(localStorage.getItem(CFG_KEY) || '{}')); } catch { S.cfg = { ...PADRAO }; } }
+function salvarCfg() { try { localStorage.setItem(CFG_KEY, JSON.stringify(S.cfg)); } catch (e) { log('Aviso: não foi possível salvar o modelo no navegador (' + e.name + ').'); } }
+
+/* ---------- bibliotecas ---------- */
+function loadScript(u) { return new Promise((ok, no) => { const s = document.createElement('script'); s.src = u; s.onload = ok; s.onerror = () => { s.remove(); no(); }; document.head.appendChild(s); }); }
+async function loadFirst(urls, check) { for (const u of urls) { try { await loadScript(u); if (check()) return u; } catch { } } return null; }
+async function carregarLibs() {
+  renderLibs();
+  await Promise.all([
+    loadFirst(LIBS.pdflib, () => !!window.PDFLib).then(u => { S.libs.pdflib = !!u; renderLibs(); }),
+    loadFirst(LIBS.jszip, () => !!window.JSZip).then(u => { S.libs.jszip = !!u; renderLibs(); }),
+    loadFirst(LIBS.xlsx, () => !!window.XLSX).then(u => { S.libs.xlsx = !!u; renderLibs(); }),
+    (async () => { for (const u of LIBS.pdfjs) { try { window.pdfjsLib = await import(u); S.libs.pdfjsUrl = u; S.libs.pdfjs = true; break; } catch { } } if (!S.libs.pdfjs) S.libs.pdfjs = false; renderLibs(); })()
+  ]);
+  if (!S.libs.pdfjs || !S.libs.pdflib || !S.libs.jszip) log('ATENÇÃO: biblioteca essencial não carregou. Verifique a internet/proxy e recarregue a página (Ctrl+F5).');
+}
+function renderLibs() {
+  const st = v => v === null ? 'wait' : v ? 'ok' : 'no';
+  $('#libs').innerHTML = [['Leitor PDF', S.libs.pdfjs], ['Gerador PDF', S.libs.pdflib], ['ZIP/Excel', S.libs.jszip], ['Excel (xls/xlsb)', S.libs.xlsx]]
+    .map(([n, v]) => `<span class="chip ${st(v)}" title="${v === false ? 'não carregou' : v ? 'carregado' : 'carregando'}">${n}</span>`).join('');
+}
+async function abrirPdfjs(bytes) {
+  if (!pdfjsLib.GlobalWorkerOptions.workerSrc) pdfjsLib.GlobalWorkerOptions.workerSrc = S.libs.pdfjsUrl.replace('pdf.min.mjs', 'pdf.worker.min.mjs');
+  return pdfjsLib.getDocument({ data: bytes.slice() }).promise;
+}
+async function textoPagina(page) {
+  const tc = await page.getTextContent();
+  const its = tc.items.filter(x => 'str' in x && x.str !== '').map(x => ({ s: x.str, x: x.transform[4], y: x.transform[5] }));
+  its.sort((a, b) => b.y - a.y || a.x - b.x);
+  const linhas = []; let ly = null, cur = [];
+  const fecha = () => { if (cur.length) linhas.push(cur.sort((a, b) => a.x - b.x).map(z => z.s).join(' ').replace(/[ \u00a0]{2,}/g, ' ').trim()); cur = []; };
+  for (const it of its) { if (ly !== null && Math.abs(it.y - ly) > 2) fecha(); cur.push(it); ly = it.y; }
+  fecha();
+  return linhas.join('\n');
+}
+
+function log(m) { const el = $('#log'); const h = new Date().toLocaleTimeString('pt-BR'); el.textContent += `[${h}] ${m}\n`; el.scrollTop = el.scrollHeight; }
+function prog(a, t, txt) { $('#progBar').style.width = t ? (100 * a / t).toFixed(1) + '%' : '0'; $('#progTxt').textContent = txt || (t ? `${a}/${t}` : '—'); }
+
+/* ---------- importação de PDFs ---------- */
+async function importarPdfs(files) {
+  if (!S.libs.pdfjs) { alert('O leitor de PDF ainda não carregou (verifique a internet) — aguarde alguns segundos e tente novamente.'); return; }
+  for (const f of files) {
+    if (!/\.pdf$/i.test(f.name)) continue;
+    if (S.arquivos.some(a => a.nome === f.name && a.tamanho === f.size)) { log(`Ignorado (já carregado): ${f.name}`); continue; }
+    try {
+      const bytes = new Uint8Array(await f.arrayBuffer());
+      const pdf = await abrirPdfjs(bytes);
+      const textos = [], paginas = [];
+      for (let i = 1; i <= pdf.numPages; i++) { const tx = await textoPagina(await pdf.getPage(i)); textos.push(tx); paginas.push(Core.parsePagina(tx)); if (i % 10 === 0) { $('#listaPdf').textContent = `Lendo ${f.name}: página ${i}/${pdf.numPages}...`; await tick(); } }
+      const ai = S.arquivos.length;
+      S.arquivos.push({ nome: f.name, tamanho: f.size, bytes, nPag: pdf.numPages, textos, lib: null });
+      const grupos = Core.agruparPaginas(paginas);
+      const semTexto = textos.filter(t => t.replace(/\s/g, '').length < 20).length;
+      grupos.forEach(g => S.docs.push(Object.assign(g, { id: S.docs.length + 1, arq: ai, arquivo: f.name, sel: false, selManual: false, emailManual: '' })));
+      log(`PDF lido: ${f.name} — ${pdf.numPages} página(s), ${grupos.length} documento(s) por empregado.` + (semTexto ? ` ATENÇÃO: ${semTexto} página(s) sem texto (imagem/escaneado).` : ''));
+    } catch (e) { log(`ERRO ao ler ${f.name}: ${e.message || e}`); alert(`Não foi possível ler ${f.name}: ${e.message || e}`); }
+  }
+  cruzar(); renderTudo();
+  if (S.docs.length) trocarTab('conf');
+}
+function renderListaPdf() {
+  $('#listaPdf').innerHTML = S.arquivos.length ? `<table class="steps"><tr><th>Arquivo</th><th>Páginas</th><th>Documentos</th></tr>${S.arquivos.map((a, i) => `<tr><td>${esc(a.nome)}</td><td>${a.nPag}</td><td>${S.docs.filter(d => d.arq === i).length}</td></tr>`).join('')}</table>` : '<span class="muted">Nenhum PDF carregado.</span>';
+}
+
+/* ---------- base de ativos ---------- */
+const ALIASES = {
+  matricula: ['MATRICULA', 'ID', 'CODIGO', 'REGISTRO', 'MATR', 'CHAPA', 'ID FUNCIONARIO', 'CODIGO FUNCIONARIO', 'NUMERO MATRICULA'],
+  cpf: ['CPF', 'CPF FUNCIONARIO', 'CPF COLABORADOR', 'NUMERO CPF', 'NUMERO DO CPF'],
+  nome: ['NOME', 'NOME COMPLETO', 'NOME FUNCIONARIO', 'NOME DO FUNCIONARIO', 'COLABORADOR', 'FUNCIONARIO'],
+  email: ['EMAIL ALTERNATIVO', 'E MAIL ALTERNATIVO', 'EMAIL PESSOAL', 'E MAIL PESSOAL', 'EMAIL', 'E MAIL', 'EMAIL CORPORATIVO', 'E MAIL CORPORATIVO', 'CORREIO ELETRONICO', 'ENDERECO DE EMAIL', 'ENDERECO DE E MAIL'],
+  deslig: ['DATA DESLIGAMENTO', 'DATA DE DESLIGAMENTO', 'DESLIGAMENTO', 'DATA DEMISSAO', 'DATA DE DEMISSAO', 'DEMISSAO']
+};
+const PINS = { matricula: 3, cpf: 5, nome: 6, deslig: 10 };
+const ROTULOS = { matricula: 'Matrícula *', cpf: 'CPF *', nome: 'Nome *', email: 'E-mail principal *', email2: 'E-mail alternativo (se o principal vazio)', deslig: 'Data de desligamento (opcional)' };
+const colLetra = i => { let s = ''; i++; while (i > 0) { const r = (i - 1) % 26; s = String.fromCharCode(65 + r) + s; i = Math.floor((i - 1) / 26); } return s; };
+function acharCol(cab, chave, usados) {
+  const N = cab.map(h => Core.normTxt(h));
+  const proib = h => chave === 'cpf' && /DEPEND|RESP|CONJ|MAE|PAI/.test(h);
+  for (const a of ALIASES[chave] || []) { const i = N.findIndex((h, k) => h === a && !usados.has(k) && !proib(h)); if (i >= 0) return i; }
+  for (const a of ALIASES[chave] || []) { if (a.length < 5) continue; const i = N.findIndex((h, k) => h.includes(a) && !usados.has(k) && !proib(h)); if (i >= 0) return i; }
+  return -1;
+}
+function lerCsvTexto(txt) {
+  const linhas = txt.replace(/\r\n?/g, '\n').split('\n'); const cab = linhas[0] || '';
+  const d = [';', '\t', ','].map(x => [x, cab.split(x).length]).sort((a, b) => b[1] - a[1])[0][0];
+  const out = [];
+  for (const l of linhas) {
+    if (!l.trim()) continue; const cel = []; let cur = '', q = false;
+    for (let i = 0; i < l.length; i++) { const c = l[i]; if (q) { if (c === '"') { if (l[i + 1] === '"') { cur += '"'; i++; } else q = false; } else cur += c; } else if (c === '"') q = true; else if (c === d) { cel.push(cur); cur = ''; } else cur += c; }
+    cel.push(cur); out.push(cel.map(x => x.trim()));
+  }
+  return out;
+}
+async function importarBase(f) {
+  try {
+    const buf = await f.arrayBuffer(); let abas;
+    if (/\.(csv|txt)$/i.test(f.name)) {
+      let txt = new TextDecoder('utf-8').decode(buf); if (txt.includes('\uFFFD')) txt = new TextDecoder('windows-1252').decode(buf);
+      abas = [{ nome: f.name, linhas: lerCsvTexto(txt.replace(/^\uFEFF/, '')) }];
+    } else if (window.XLSX) {
+      const wb = XLSX.read(buf, { type: 'array' });
+      abas = wb.SheetNames.map(n => ({ nome: n, linhas: XLSX.utils.sheet_to_json(wb.Sheets[n], { header: 1, raw: true, defval: '' }).map(r => r.map(v => v == null ? '' : String(v))) }));
+    } else if (/\.(xlsx|xlsm)$/i.test(f.name) && window.JSZip) {
+      abas = await MiniXlsx.ler(buf);
+    } else throw new Error('Para .xls/.xlsb é preciso a biblioteca Excel (não carregou). Salve como .xlsx ou .csv.');
+    let melhor = null;
+    for (const a of abas) {
+      for (let r = 0; r < Math.min(25, a.linhas.length); r++) {
+        const N = (a.linhas[r] || []).map(h => Core.normTxt(h));
+        if (N.some(h => h === 'CPF' || (/\bCPF\b/.test(h) && !/DEPEND|RESP|CONJ/.test(h)))) {
+          const n = a.linhas.length - r - 1; if (!melhor || n > melhor.n) melhor = { aba: a.nome, r, n, linhas: a.linhas }; break;
+        }
+      }
+    }
+    if (!melhor) throw new Error('Não encontrei uma linha de cabeçalho com a coluna CPF em nenhuma aba.');
+    const cab = melhor.linhas[melhor.r].map(h => String(h).trim());
+    const dados = melhor.linhas.slice(melhor.r + 1).filter(l => l && l.some(v => String(v).trim() !== ''));
+    const usados = new Set(), map = {};
+    for (const k of ['cpf', 'matricula', 'nome', 'email', 'deslig']) {
+      let i = -1; const pref = S.cfg.mapPref?.[k];
+      if (pref) i = cab.findIndex(h => h === pref);
+      if (i < 0) i = acharCol(cab, k, usados);
+      if (i < 0 && PINS[k] !== undefined && cab.length >= 40) i = PINS[k];
+      map[k] = i; if (i >= 0) usados.add(i);
+    }
+    let i2 = -1; const p2 = S.cfg.mapPref?.email2;
+    if (p2) i2 = cab.findIndex(h => h === p2);
+    if (i2 < 0) i2 = cab.findIndex((h, k) => !usados.has(k) && /MAIL/.test(Core.normTxt(h)));
+    map.email2 = i2;
+    S.base = { arquivo: f.name, aba: melhor.aba, cab, dados, map };
+    renderMapa(); aplicarBase();
+    log(`Base carregada: ${f.name} — aba "${melhor.aba}", ${dados.length} linha(s).`);
+  } catch (e) { log('ERRO na base: ' + (e.message || e)); alert('Erro na base: ' + (e.message || e)); }
+}
+function renderMapa() {
+  const b = S.base; if (!b) return;
+  const opts = sel => `<option value="-1">— não usar —</option>` + b.cab.map((h, i) => `<option value="${i}" ${i === sel ? 'selected' : ''}>${colLetra(i)} · ${esc(h || '(sem título)')}</option>`).join('');
+  $('#mapGrid').innerHTML = Object.keys(ROTULOS).map(k => `<div><label class="f">${ROTULOS[k]}</label><select data-map="${k}">${opts(b.map[k])}</select></div>`).join('');
+  $('#mapBox').style.display = '';
+}
+function aplicarBase() {
+  const b = S.base; if (!b) return;
+  $$('#mapGrid select').forEach(s => { b.map[s.dataset.map] = parseInt(s.value, 10); });
+  const falta = ['cpf', 'matricula', 'nome', 'email'].filter(k => b.map[k] < 0);
+  S.cfg.mapPref = {}; for (const k in b.map) if (b.map[k] >= 0) S.cfg.mapPref[k] = b.cab[b.map[k]]; salvarCfg();
+  b.idx = new Map(); let cpfInval = 0;
+  b.dados.forEach((l, i) => { const c = Core.normCPF(l[b.map.cpf]); if (!Core.validCPF(c)) { cpfInval++; return; } if (!b.idx.has(c)) b.idx.set(c, []); b.idx.get(c).push(i); });
+  $('#infoBase').innerHTML = `<b>${esc(b.arquivo)}</b> · aba <b>${esc(b.aba)}</b> · ${b.dados.length} linha(s) · ${b.idx.size} CPF(s) válidos` + (cpfInval ? ` · <span style="color:var(--wine)">${cpfInval} linha(s) com CPF inválido/vazio</span>` : '') + (falta.length ? `<div class="banner warn" style="margin-top:8px">Mapeie as colunas obrigatórias: ${falta.map(k => ROTULOS[k]).join(', ')}</div>` : '');
+  cruzar(); renderTudo();
+}
+
+/* ---------- cruzamento e status ---------- */
+const v = (l, i) => i >= 0 ? String(l[i] ?? '').trim() : '';
+function cruzar() {
+  const b = S.base, okMap = b && ['cpf', 'matricula', 'nome', 'email'].every(k => b.map[k] >= 0);
+  for (const d of S.docs) {
+    d.obs = []; d.bMatricula = d.bNome = d.bEmail = d.emailUsado = ''; d.naBase = false;
+    if (!d.cpf) { d.status = 'ERRO'; d.obs.push('CPF não encontrado/inválido no PDF'); }
+    else if (d.cpfConflito) { d.status = 'ERRO'; d.obs.push('Mais de um CPF no mesmo grupo de páginas: ' + d.cpfs.map(Core.fmtCPF).join(', ')); }
+    else if (!okMap) { d.status = 'PENDENTE'; d.obs.push(b ? 'Mapeamento da base incompleto' : 'Base de ativos não carregada'); }
+    else {
+      const hits = b.idx.get(d.cpf) || [];
+      if (!hits.length) { d.status = 'PENDENTE'; d.obs.push('CPF não localizado na base'); }
+      else {
+        const mPdf = Core.onlyDigits(d.matricula).replace(/^0+/, '');
+        const mOk = l => { const mb = Core.onlyDigits(v(l, b.map.matricula)).replace(/^0+/, ''); return mPdf && mb && (mb === mPdf || (mPdf.length >= 3 && mb.endsWith(mPdf))); };
+        let li = hits.find(i => mOk(b.dados[i])); const achouMat = li !== undefined; if (!achouMat) li = hits[0];
+        const l = b.dados[li]; d.naBase = true;
+        d.bMatricula = v(l, b.map.matricula); d.bNome = v(l, b.map.nome);
+        const e1 = v(l, b.map.email), e2 = v(l, b.map.email2);
+        d.bEmail = Core.validEmail(e1) ? e1 : (Core.validEmail(e2) ? e2 : (e1 || e2));
+        d.status = 'PRONTO';
+        if (hits.length > 1) d.obs.push(`CPF aparece ${hits.length}x na base` + (achouMat ? ' (desempatado pela matrícula)' : ''));
+        if (!achouMat) { d.status = 'ALERTA'; d.obs.push(`Matrícula PDF ${d.matricula || '—'} ≠ base ${d.bMatricula || '—'}`); }
+        const np = Core.normTxt(d.nome).split(' '), nb = Core.normTxt(d.bNome).split(' ');
+        if (d.nome && d.bNome && Core.normTxt(d.nome) !== Core.normTxt(d.bNome) && !(np[0] === nb[0] && np[np.length - 1] === nb[nb.length - 1])) { d.status = 'ALERTA'; d.obs.push('Nome PDF diferente do nome da base'); }
+        if (v(l, b.map.deslig)) { d.status = 'ALERTA'; d.obs.push('Consta data de desligamento na base: ' + v(l, b.map.deslig)); }
+        if (!Core.validEmail(e1) && Core.validEmail(e2)) d.obs.push('E-mail principal vazio/inválido — usado o 2º e-mail');
+      }
+    }
+    if (d.nomeConflito) { if (d.status === 'PRONTO') d.status = 'ALERTA'; d.obs.push('Nomes diferentes entre as páginas do grupo'); }
+    if (d.cpfSemRotulo) { if (d.status === 'PRONTO') d.status = 'ALERTA'; d.obs.push('CPF localizado sem o rótulo "CPF"'); }
+    if (!d.inicio && d.status === 'PRONTO') { d.status = 'ALERTA'; d.obs.push('Período de gozo não identificado'); }
+    if (!d.tipos.includes('Recibo') && d.cpf) d.obs.push('Grupo sem página de Recibo: ' + d.tipos.join(' + '));
+    d.emailUsado = d.emailManual || d.bEmail;
+    if (d.emailManual) { d.obs.push('E-mail informado manualmente'); if (d.cpf && !d.cpfConflito && d.status === 'PENDENTE') d.status = 'ALERTA'; }
+    if (d.cpf && !d.cpfConflito && (okMap || d.emailManual) && !Core.validEmail(d.emailUsado)) { d.status = 'PENDENTE'; d.obs.push(d.emailUsado ? 'E-mail inválido: ' + d.emailUsado : 'Sem e-mail na base'); }
+    if (!d.selManual) d.sel = d.status === 'PRONTO';
+  }
+}
+
+/* ---------- placeholders / nomes ---------- */
+const titulo = s => String(s || '').toLowerCase().replace(/(^|\s)\S/g, c => c.toUpperCase());
+function dados(d) {
+  const nome = d.bNome || d.nome || 'Colaborador(a)';
+  return { nome, primeiro_nome: titulo(nome.split(' ')[0]), matricula: d.matricula || d.bMatricula || 'N/A', inicio: d.inicio || '—', fim: d.fim || '—', retorno: d.retorno || '—', dias: d.dias || '—', pagamento: d.pagamento || '—', aquisitivo: d.aquisitivo || '—', empresa: d.empresa || '', liquido: d.liquido ? 'R$ ' + d.liquido : '—' };
+}
+const preencher = (tpl, d) => { const x = dados(d); return String(tpl || '').replace(/\{(\w+)\}/g, (m, k) => k in x ? x[k] : m); };
+function nomeAnexo(d) {
+  let base = preencher(S.cfg.anexo || PADRAO.anexo, d).replace(/\//g, '-');
+  base = base.replace(/\d{3}\.?\d{3}\.?\d{3}-?\d{2}/g, '');
+  return (Core.nomeArquivo(base) || 'FERIAS') + '.pdf';
+}
+function nomeSeparado(d) { const n = Core.nomeArquivo(d.nome || d.bNome || 'SEM_NOME'); return d.cpf ? `CPF_${d.cpf}_${n}.pdf` : `SEMID_MAT_${d.matricula || 'X'}_${n}.pdf`; }
+const unico = (set, nome) => { let n = nome, i = 2; const b = nome.replace(/(\.\w+)$/, ''), e = (nome.match(/\.\w+$/) || [''])[0]; while (set.has(n.toLowerCase())) n = `${b}_${i++}${e}`; set.add(n.toLowerCase()); return n; };
+
+/* ---------- geração de PDF / MSG ---------- */
+async function gerarPdf(d, proteger) {
+  const a = S.arquivos[d.arq];
+  if (!a.lib) a.lib = await PDFLib.PDFDocument.load(a.bytes, { ignoreEncryption: true });
+  const out = await PDFLib.PDFDocument.create();
+  (await out.copyPages(a.lib, d.paginas)).forEach(p => out.addPage(p));
+  out.setTitle(`Férias - ${d.bNome || d.nome || ''}`); out.setAuthor('Recursos Humanos'); out.setCreator('Envio de Férias ADP'); out.setProducer('Sonova RH');
+  await out.flush();
+  if (proteger) Core.criptografarPdfDoc(out, d.cpf, d.cpf);
+  return out.save({ useObjectStreams: false });
+}
+const listaEmails = s => String(s || '').split(/[;,]/).map(x => x.trim()).filter(Boolean);
+function msgDe(d, anexoNome, anexoBytes) {
+  const corpo = preencher(S.cfg.corpo, d);
+  return MsgWriter.criar({ para: [d.emailUsado], cc: listaEmails(S.cfg.cc), assunto: preencher(S.cfg.assunto, d), texto: Core.corpoParaTexto(corpo), html: Core.corpoParaHtml(corpo), anexos: [{ nome: anexoNome, dados: anexoBytes }] });
+}
+function baixar(blob, nome) { const u = URL.createObjectURL(blob); const a = document.createElement('a'); a.href = u; a.download = nome; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 4000); }
+const carimbo = () => { const d = new Date(), p = n => String(n).padStart(2, '0'); return `${d.getFullYear()}${p(d.getMonth() + 1)}${p(d.getDate())}_${p(d.getHours())}${p(d.getMinutes())}`; };
+const podeEmail = d => d.sel && d.cpf && !d.cpfConflito && Core.validEmail(d.emailUsado);
+
+/* destino: pasta escolhida pelo usuário (File System Access) ou downloads individuais */
+async function abrirDestino() {
+  if (window.showDirectoryPicker) {
+    try {
+      const raiz = await window.showDirectoryPicker({ id: 'sonova_ferias', mode: 'readwrite', startIn: 'documents' });
+      const pasta = await raiz.getDirectoryHandle('Ferias_' + carimbo(), { create: true });
+      const subs = {};
+      const nome = `${raiz.name}\\${pasta.name}`; $('#pastaAtual').textContent = nome;
+      return { tipo: 'pasta', nome, async gravar(sub, arq, bytes) {
+        const dir = sub ? (subs[sub] ||= await pasta.getDirectoryHandle(sub, { create: true })) : pasta;
+        const fh = await dir.getFileHandle(arq, { create: true }); const w = await fh.createWritable(); await w.write(bytes); await w.close();
+      } };
+    } catch (e) {
+      if (e.name === 'AbortError') return null;
+      log(`Não foi possível usar a pasta escolhida (${e.name}: ${e.message}). Vou baixar os arquivos um a um.`);
+    }
+  } else log('Este navegador não permite escolher pasta; os arquivos serão baixados um a um em Downloads.');
+  $('#pastaAtual').textContent = 'Downloads (arquivos individuais)';
+  return { tipo: 'download', nome: 'Downloads', async gravar(sub, arq, bytes) { baixar(new Blob([bytes]), arq); await new Promise(r => setTimeout(r, 400)); } };
+}
+
+async function gerar(tipo) {
+  if (!S.docs.length) { alert('Carregue os PDFs primeiro.'); return; }
+  if (tipo === 'xlsx') { baixar(new Blob([await conferenciaXlsx()]), `Conferencia_Ferias_${carimbo()}.xlsx`); log('Conferência Excel gerada.'); return; }
+  if (tipo === 'csv') { baixar(conferenciaCsv(), `Conferencia_Ferias_${carimbo()}.csv`); log('Conferência CSV gerada.'); return; }
+  if (!window.PDFLib) { alert('Gerador de PDF não carregado. Verifique a internet e recarregue (Ctrl+F5).'); return; }
+  const querSep = tipo === 'sep' || tipo === 'tudo', querMsg = tipo === 'msg' || tipo === 'tudo';
+  const emailDocs = S.docs.filter(podeEmail);
+  if (querMsg && !emailDocs.length && tipo === 'msg') { alert('Nenhuma linha selecionada com CPF e e-mail válido. Confira a aba Conferência.'); return; }
+  const dest = await abrirDestino(); if (!dest) return;          // usuário cancelou a escolha da pasta
+  const btns = $$('#tab-ger button'); btns.forEach(b => b.disabled = true);
+  const nSep = new Set(), nMsg = new Set(); const alvo = querSep ? S.docs : emailDocs;
+  let i = 0, cS = 0, cM = 0, falhas = 0;
+  log(`Geração iniciada (${tipo}) em: ${dest.nome}. Documentos: ${alvo.length}; rascunhos previstos: ${querMsg ? emailDocs.length : 0}.`);
+  try {
+    for (const d of alvo) {
+      i++; prog(i, alvo.length, `Gerando ${i}/${alvo.length} — ${d.bNome || d.nome}`); await tick();
+      try {
+        if (querSep) { d.arqSeparado = unico(nSep, nomeSeparado(d)); await dest.gravar('PDF_separados_CPF', d.arqSeparado, await gerarPdf(d, S.cfg.protSep && !!d.cpf)); cS++; }
+        if (querMsg && podeEmail(d)) {
+          const anexo = nomeAnexo(d); d.arqAnexo = anexo;
+          const arqMsg = unico(nMsg, anexo.replace(/\.pdf$/i, '.msg'));
+          await dest.gravar('Rascunhos_MSG', arqMsg, msgDe(d, anexo, await gerarPdf(d, S.cfg.protAnexo))); d.arqMsg = arqMsg; cM++;
+        }
+      } catch (e) { falhas++; log(`FALHA ${d.bNome || d.nome} (CPF ${Core.fmtCPF(d.cpf)}): ${e.message || e}`); }
+    }
+    S.docs.filter(d => d.sel && !podeEmail(d)).forEach(d => querMsg && log(`Sem rascunho (selecionado, mas ${!d.cpf ? 'sem CPF' : 'sem e-mail válido'}): ${d.bNome || d.nome}`));
+    if (tipo === 'tudo') await dest.gravar('', `Conferencia_Ferias_${carimbo()}.xlsx`, await conferenciaXlsx());
+    const msg = `Concluído em ${dest.nome}: ${cS} PDF(s) separado(s), ${cM} rascunho(s) .msg${falhas ? `, ${falhas} falha(s)` : ''}.`;
+    prog(1, 1, msg); log(msg);
+    if (cM) log('Próximo passo: abra a pasta Rascunhos_MSG, selecione tudo (Ctrl+A) e arraste para a pasta Rascunhos do Outlook.');
+  } catch (e) { log('ERRO na gravação: ' + (e.message || e)); alert('Erro na gravação: ' + (e.message || e)); }
+  finally { btns.forEach(b => b.disabled = false); renderTabela(); }
+}
+
+/* ---------- conferência (Excel / CSV) ---------- */
+const COLS_EXP = [
+  ['#', d => d.id, 5], ['Status', d => d.status, 10], ['Selecionado', d => d.sel ? 'SIM' : 'NÃO', 9], ['Arquivo origem', d => d.arquivo, 26], ['Páginas', d => d.paginas.map(p => p + 1).join(','), 8], ['Tipos', d => d.tipos.join(' + '), 16],
+  ['Matrícula PDF', d => d.matricula, 10], ['Nome PDF', d => d.nome, 32], ['CPF', d => Core.fmtCPF(d.cpf), 14], ['Empresa', d => d.empresa, 30], ['CNPJ', d => d.cnpj, 18],
+  ['Aquisitivo', d => d.aquisitivo, 22], ['Gozo início', d => d.inicio, 11], ['Gozo fim', d => d.fim, 11], ['Dias', d => d.dias, 6], ['Retorno', d => d.retorno, 11], ['Pagamento', d => d.pagamento, 11], ['Líquido', d => Core.brNum(d.liquido) ?? '', 11],
+  ['Matrícula base', d => d.bMatricula, 10], ['Nome base', d => d.bNome, 32], ['E-mail usado', d => d.emailUsado, 32], ['Observações', d => d.obs.join(' | '), 60], ['PDF separado', d => d.arqSeparado || '', 40], ['Rascunho .msg', d => d.arqMsg || '', 40]
+];
+function conferenciaXlsx() { return MiniXlsx.escrever([{ nome: 'Conferencia', cab: COLS_EXP.map(c => c[0]), linhas: S.docs.map(d => COLS_EXP.map(c => c[1](d))), larguras: COLS_EXP.map(c => c[2]) }]); }
+function conferenciaCsv() {
+  const q = x => { const s = typeof x === 'number' ? String(x).replace('.', ',') : String(x ?? ''); return /[;"\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
+  const linhas = [COLS_EXP.map(c => c[0]).join(';')].concat(S.docs.map(d => COLS_EXP.map(c => q(c[1](d))).join(';')));
+  return new Blob(['\uFEFF' + linhas.join('\r\n')], { type: 'text/csv;charset=utf-8' });
+}
+
+/* ---------- renderização ---------- */
+const COLS = [
+  { k: 'sel', t: '' }, { k: 'id', t: '#' }, { k: 'status', t: 'Status' }, { k: 'matricula', t: 'Matrícula' }, { k: 'nome', t: 'Nome (PDF)' }, { k: 'cpf', t: 'CPF' },
+  { k: 'empresa', t: 'Empresa' }, { k: 'inicio', t: 'Gozo início' }, { k: 'fim', t: 'Gozo fim' }, { k: 'dias', t: 'Dias' }, { k: 'pagamento', t: 'Pagamento' }, { k: 'liquido', t: 'Líquido' },
+  { k: 'bNome', t: 'Nome (base)' }, { k: 'emailUsado', t: 'E-mail' }, { k: 'obs', t: 'Observações' }
+];
+const dataNum = s => { const m = /(\d{2})\/(\d{2})\/(\d{4})/.exec(s || ''); return m ? +(m[3] + m[2] + m[1]) : 0; };
+function valorOrd(d, k) {
+  if (['inicio', 'fim', 'pagamento'].includes(k)) return dataNum(d[k]);
+  if (k === 'liquido') return Core.brNum(d.liquido) ?? -1;
+  if (['id', 'dias', 'matricula'].includes(k)) return +String(d[k]).replace(/\D/g, '') || 0;
+  if (k === 'obs') return d.obs.join(' ');
+  if (k === 'sel') return d.sel ? 1 : 0;
+  return String(d[k] ?? '').toUpperCase();
+}
+function filtrados() {
+  const q = Core.normTxt($('#fBusca').value), st = $('#fStatus').value, em = $('#fEmpresa').value;
+  return S.docs.filter(d => (!st || d.status === st) && (!em || d.empresa === em) &&
+    (!q || Core.normTxt([d.nome, d.bNome, d.cpf, Core.fmtCPF(d.cpf), d.matricula, d.emailUsado, d.obs.join(' ')].join(' ')).includes(q)))
+    .sort((a, b) => { const x = valorOrd(a, S.sort.k), y = valorOrd(b, S.sort.k); return (x > y ? 1 : x < y ? -1 : a.id - b.id) * S.sort.dir; });
+}
+function renderTabela() {
+  $('#tbl thead').innerHTML = '<tr>' + COLS.map(c => c.k === 'sel' ? `<th style="width:28px"><input type="checkbox" class="chk" id="chkTodos" title="Selecionar/limpar visíveis"></th>` : `<th data-k="${c.k}">${c.t}${S.sort.k === c.k ? (S.sort.dir === 1 ? ' ^' : ' v') : ''}</th>`).join('') + '</tr>';
+  const rows = filtrados();
+  $('#tbl tbody').innerHTML = rows.map(d => `<tr data-id="${d.id}" class="${d.sel ? 'sel' : ''}">
+    <td><input type="checkbox" class="chk" data-sel="${d.id}" ${d.sel ? 'checked' : ''}></td><td>${d.id}</td><td><span class="badge b-${d.status}">${d.status}</span></td>
+    <td>${esc(d.matricula)}</td><td title="${esc(d.nome)}">${esc(d.nome)}</td><td>${esc(Core.fmtCPF(d.cpf))}</td><td title="${esc(d.empresa)}">${esc(d.empresa)}</td>
+    <td>${esc(d.inicio)}</td><td>${esc(d.fim)}</td><td>${esc(d.dias)}</td><td>${esc(d.pagamento)}</td><td style="text-align:right">${esc(d.liquido)}</td>
+    <td title="${esc(d.bNome)}">${esc(d.bNome)}</td><td title="${esc(d.emailUsado)}">${esc(d.emailUsado)}</td><td title="${esc(d.obs.join(' | '))}">${esc(d.obs.join(' | '))}</td></tr>`).join('')
+    || `<tr><td colspan="${COLS.length}" class="muted" style="padding:16px">Nenhum documento ${S.docs.length ? 'no filtro atual' : 'carregado — importe os PDFs na aba 1'}.</td></tr>`;
+  const ct = $('#chkTodos'); if (ct) ct.checked = rows.length > 0 && rows.every(d => d.sel);
+  renderKpis();
+}
+function renderKpis() {
+  const D = S.docs, c = s => D.filter(d => d.status === s).length, st = $('#fStatus').value;
+  const liq = D.reduce((a, d) => a + (Core.brNum(d.liquido) || 0), 0);
+  const k = [['', 'Documentos', D.length, ''], ['', 'Páginas', D.reduce((a, d) => a + d.paginas.length, 0), ''], ['', 'CPF válido', D.filter(d => d.cpf).length, ''], ['', 'Na base', D.filter(d => d.naBase).length, ''],
+    ['PRONTO', 'Prontos', c('PRONTO'), 'k-ok'], ['ALERTA', 'Alertas', c('ALERTA'), 'k-al'], ['PENDENTE', 'Pendentes', c('PENDENTE'), 'k-pe'], ['ERRO', 'Erros', c('ERRO'), 'k-er'],
+    ['', 'Selecionados p/ e-mail', D.filter(podeEmail).length, ''], ['', 'Total líquido', liq.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' }), '']];
+  $('#kpis').innerHTML = k.map(([s, l, val, cls]) => `<div class="kpi ${cls} ${s && s === st ? 'on' : ''}" data-st="${s}"><div class="v">${val}</div><div class="l">${l}</div></div>`).join('');
+  const sb = !S.base ? `<div class="banner warn"><b>Base de ativos não carregada.</b> Os PDFs já podem ser separados e renomeados por CPF; para criar os rascunhos, carregue a base na aba 1 (CPF, Matrícula, Nome e E-mail).</div>` : '';
+  $('#bannerConf').innerHTML = sb; $('#bannerGer').innerHTML = sb;
+  const emps = [...new Set(D.map(d => d.empresa).filter(Boolean))].sort(), cur = $('#fEmpresa').value;
+  $('#fEmpresa').innerHTML = '<option value="">Todas as empresas</option>' + emps.map(e => `<option ${e === cur ? 'selected' : ''}>${esc(e)}</option>`).join('');
+}
+function renderPreview() {
+  const d = S.docs.find(podeEmail) || S.docs.find(x => x.cpf) || S.docs[0];
+  if (!d) { $('#pvQuem').textContent = 'Carregue os PDFs para ver a prévia com dados reais.'; $('#pvPara').textContent = $('#pvAssunto').textContent = $('#pvAnexo').textContent = '—'; $('#pvCorpo').innerHTML = Core.corpoParaHtml(S.cfg.corpo); return; }
+  $('#pvQuem').textContent = `Prévia com: #${d.id} ${d.bNome || d.nome}`;
+  $('#pvPara').textContent = (d.emailUsado || '(sem e-mail)') + (S.cfg.cc ? `  ·  CC: ${S.cfg.cc}` : '');
+  $('#pvAssunto').textContent = preencher(S.cfg.assunto, d); $('#pvAnexo').textContent = nomeAnexo(d) + (S.cfg.protAnexo ? '  (protegido · senha = CPF)' : '  (sem senha)');
+  $('#pvCorpo').innerHTML = Core.corpoParaHtml(preencher(S.cfg.corpo, d));
+}
+function renderTudo() { renderTabela(); renderPreview(); renderListaPdf(); }
+
+/* ---------- modal (duplo clique) ---------- */
+function abrirModal(id) {
+  const d = S.docs.find(x => x.id === id); if (!d) return;
+  const a = S.arquivos[d.arq];
+  $('#mdTitulo').textContent = `#${d.id} · ${d.bNome || d.nome || 'Sem nome'}`;
+  const kv = [['Status', `<span class="badge b-${d.status}">${d.status}</span>`], ['Observações', esc(d.obs.join(' | ') || '—')], ['Arquivo / páginas', `${esc(d.arquivo)} · pág. ${d.paginas.map(p => p + 1).join(', ')} (${esc(d.tipos.join(' + '))})`],
+    ['CPF (senha)', esc(Core.fmtCPF(d.cpf) || '—')], ['Matrícula PDF / base', `${esc(d.matricula || '—')} / ${esc(d.bMatricula || '—')}`], ['Nome PDF / base', `${esc(d.nome || '—')} / ${esc(d.bNome || '—')}`],
+    ['Empresa', `${esc(d.empresa)} ${esc(d.cnpj)}`], ['Período aquisitivo', esc(d.aquisitivo || '—')], ['Gozo', `${esc(d.inicio || '—')} a ${esc(d.fim || '—')} · ${esc(d.dias || '—')} dia(s)${d.diasAbono ? ' · abono ' + esc(d.diasAbono) : ''}`],
+    ['Retorno / pagamento', `${esc(d.retorno || '—')} / ${esc(d.pagamento || '—')}`], ['Líquido', d.liquido ? 'R$ ' + esc(d.liquido) : '—'], ['E-mail da base', esc(d.bEmail || '—')],
+    ['PDF separado', esc(nomeSeparado(d))], ['Anexo do e-mail', esc(nomeAnexo(d))]];
+  const podeMsg = d.cpf && !d.cpfConflito && Core.validEmail(d.emailUsado);
+  $('#mdCorpo').innerHTML = `<div class="kv">${kv.map(([k, val]) => `<b>${k}</b><span>${val}</span>`).join('')}</div>
+    <label class="f" style="margin-top:12px">E-mail manual (substitui o da base para esta linha)</label>
+    <div class="row"><input type="email" id="mdEmail" value="${esc(d.emailManual)}" placeholder="nome@dominio.com" style="max-width:340px"><button class="btn sm" id="mdSalvarEmail">Aplicar e-mail</button><button class="btn sm grey" id="mdLimparEmail">Voltar ao da base</button></div>
+    <div class="row" style="margin-top:12px">
+      <button class="btn sm" id="mdSep">⬇ PDF separado</button><button class="btn sm" id="mdAnexo" ${d.cpf ? '' : 'disabled'}>⬇ Anexo protegido</button>
+      <button class="btn sm green" id="mdMsg" ${podeMsg ? '' : 'disabled'}>⬇ Rascunho .msg</button><button class="btn sm sec" id="mdVer">Abrir páginas (sem senha)</button>
+    </div>
+    <h3 style="font-size:14px;margin:14px 0 6px;color:var(--dark)">Prévia do e-mail</h3>
+    <div class="kv"><b>Para</b><span>${esc(d.emailUsado || '(sem e-mail)')}</span><b>Assunto</b><span>${esc(preencher(S.cfg.assunto, d))}</span></div>
+    <div class="preview" style="margin-top:6px">${Core.corpoParaHtml(preencher(S.cfg.corpo, d))}</div>
+    <details style="margin-top:12px"><summary class="small">Texto extraído do PDF (conferência da leitura)</summary>${d.paginas.map(p => `<div class="small muted">Página ${p + 1}</div><pre class="txt">${esc(a.textos[p])}</pre>`).join('')}</details>`;
+  $('#modal').classList.add('on');
+  $('#mdSalvarEmail').onclick = () => { const e = $('#mdEmail').value.trim(); if (e && !Core.validEmail(e)) { alert('E-mail inválido.'); return; } d.emailManual = e; d.selManual = false; cruzar(); renderTudo(); abrirModal(id); };
+  $('#mdLimparEmail').onclick = () => { d.emailManual = ''; d.selManual = false; cruzar(); renderTudo(); abrirModal(id); };
+  $('#mdSep').onclick = async () => baixar(new Blob([await gerarPdf(d, S.cfg.protSep && !!d.cpf)], { type: 'application/pdf' }), nomeSeparado(d));
+  $('#mdAnexo').onclick = async () => baixar(new Blob([await gerarPdf(d, true)], { type: 'application/pdf' }), nomeAnexo(d));
+  $('#mdMsg').onclick = async () => { const n = nomeAnexo(d); baixar(new Blob([msgDe(d, n, await gerarPdf(d, S.cfg.protAnexo))], { type: 'application/vnd.ms-outlook' }), n.replace(/\.pdf$/i, '.msg')); log(`.msg gerado: ${d.bNome || d.nome}`); };
+  $('#mdVer').onclick = async () => { const u = URL.createObjectURL(new Blob([await gerarPdf(d, false)], { type: 'application/pdf' })); window.open(u, '_blank'); };
+}
+const fecharModal = () => $('#modal').classList.remove('on');
+
+/* ---------- abas / eventos ---------- */
+function trocarTab(t) { $$('#tabs button[data-tab]').forEach(b => b.classList.toggle('on', b.dataset.tab === t)); $$('.tab').forEach(s => s.classList.toggle('on', s.id === 'tab-' + t)); if (t === 'mod') renderPreview(); }
+function ligarDrop(zona, input, fn) {
+  zona.onclick = () => input.click(); input.onchange = () => { fn([...input.files]); input.value = ''; };
+  zona.addEventListener('dragover', e => { e.preventDefault(); zona.classList.add('over'); });
+  zona.addEventListener('dragleave', () => zona.classList.remove('over'));
+  zona.addEventListener('drop', e => { e.preventDefault(); zona.classList.remove('over'); fn([...e.dataTransfer.files]); });
+}
+function carregarModeloNaTela() {
+  $('#mAssunto').value = S.cfg.assunto; $('#mCC').value = S.cfg.cc; $('#mCorpo').value = S.cfg.corpo; $('#mAnexo').value = S.cfg.anexo;
+  $('#mProtAnexo').checked = !!S.cfg.protAnexo; $('#mProtSep').checked = !!S.cfg.protSep;
+}
+function init() {
+  carregarCfg(); carregarModeloNaTela(); renderLibs(); carregarLibs();
+  $('#phs').innerHTML = 'Campos (clique para inserir no corpo): ' + PLACEHOLDERS.map(p => `<span data-ph="${p}">{${p}}</span>`).join('');
+  $('#phs').onclick = e => { const p = e.target.dataset.ph; if (!p) return; const t = $('#mCorpo'), i = t.selectionStart ?? t.value.length; t.value = t.value.slice(0, i) + `{${p}}` + t.value.slice(t.selectionEnd ?? i); t.dispatchEvent(new Event('input')); t.focus(); };
+  $$('#tabs button[data-tab]').forEach(b => b.onclick = () => trocarTab(b.dataset.tab));
+  ligarDrop($('#dropPdf'), $('#inPdf'), importarPdfs);
+  ligarDrop($('#dropBase'), $('#inBase'), fs => fs[0] && importarBase(fs[0]));
+  $('#btnAplicarMapa').onclick = aplicarBase;
+  const sync = () => { S.cfg.assunto = $('#mAssunto').value; S.cfg.cc = $('#mCC').value; S.cfg.corpo = $('#mCorpo').value; S.cfg.anexo = $('#mAnexo').value; S.cfg.protAnexo = $('#mProtAnexo').checked; S.cfg.protSep = $('#mProtSep').checked; salvarCfg(); renderPreview(); };
+  ['#mAssunto', '#mCC', '#mCorpo', '#mAnexo'].forEach(s => $(s).addEventListener('input', sync)); ['#mProtAnexo', '#mProtSep'].forEach(s => $(s).addEventListener('change', sync));
+  $('#btnRestaurar').onclick = () => { if (!confirm('Restaurar o modelo padrão de e-mail?')) return; const mp = S.cfg.mapPref; S.cfg = { ...PADRAO, mapPref: mp }; salvarCfg(); carregarModeloNaTela(); renderPreview(); };
+  ['#fBusca', '#fStatus', '#fEmpresa'].forEach(s => $(s).addEventListener('input', renderTabela));
+  $('#kpis').onclick = e => { const k = e.target.closest('.kpi'); if (!k) return; const s = k.dataset.st; $('#fStatus').value = ($('#fStatus').value === s) ? '' : s; renderTabela(); };
+  $('#tbl thead').onclick = e => { if (e.target.id === 'chkTodos') { const on = e.target.checked; filtrados().forEach(d => { d.sel = on; d.selManual = true; }); renderTabela(); return; } const th = e.target.closest('th[data-k]'); if (!th) return; const k = th.dataset.k; S.sort = { k, dir: S.sort.k === k ? -S.sort.dir : 1 }; renderTabela(); };
+  $('#tbl tbody').onchange = e => { const id = +e.target.dataset.sel; if (!id) return; const d = S.docs.find(x => x.id === id); d.sel = e.target.checked; d.selManual = true; renderTabela(); };
+  $('#tbl tbody').ondblclick = e => { const tr = e.target.closest('tr[data-id]'); if (tr) abrirModal(+tr.dataset.id); };
+  $('#btnSelProntos').onclick = () => { S.docs.forEach(d => { d.sel = d.status === 'PRONTO'; d.selManual = true; }); renderTabela(); };
+  $('#btnSelVisiveis').onclick = () => { filtrados().forEach(d => { d.sel = true; d.selManual = true; }); renderTabela(); };
+  $('#btnSelLimpar').onclick = () => { S.docs.forEach(d => { d.sel = false; d.selManual = true; }); renderTabela(); };
+  $('#mdFechar').onclick = fecharModal; $('#modal').onclick = e => { if (e.target.id === 'modal') fecharModal(); };
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') fecharModal(); });
+  $('#gTudo').onclick = () => gerar('tudo'); $('#gMsg').onclick = () => gerar('msg'); $('#gSep').onclick = () => gerar('sep'); $('#gXlsx').onclick = () => gerar('xlsx'); $('#gCsv').onclick = () => gerar('csv');
+  $('#btnReset').onclick = () => { if (!confirm('Limpar PDFs, base e resultados? (o modelo de e-mail continua salvo)')) return; S.arquivos = []; S.docs = []; S.base = null; $('#infoBase').innerHTML = ''; $('#mapBox').style.display = 'none'; $('#log').textContent = ''; prog(0, 0); renderTudo(); trocarTab('imp'); log('Tela reiniciada.'); };
+  renderTudo(); log('Pronto. Carregue o PDF de férias da ADP e a base de ativos.');
+}
+document.addEventListener('DOMContentLoaded', init);
+
+</script>
+</body>
+</html>
